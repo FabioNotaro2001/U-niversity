@@ -2,20 +2,18 @@
 
 **Live demo**: [https://u-niversity.ooguy.com](https://u-niversity.ooguy.com)
 
-U‑niversity is a student‑led web application built in **PHP** and **Hack (HHVM)**, with **JavaScript** and **SCSS/CSS** for the frontend :contentReference[oaicite:1]{index=1}. It was developed as the final project for a Web Technologies course by Fabio Notaro and collaborators (Leo Giaco, Andrea Bedei) :contentReference[oaicite:2]{index=2}.
+U‑niversity is a student‑led web application built in **PHP**, **JavaScript** and **SCSS/CSS** for the frontend. It was developed as the final project for a Web Technologies course by Fabio Notaro and collaborators (Leo Giaco, Andrea Bedei)}.
 
----
 
 ## 🧩 Features
 
 - Responsive frontend using **SCSS → CSS** styling  
-- Dynamic pages powered by **PHP / Hack**
+- Dynamic pages powered by **PHP
 - **JavaScript** for interactive UI elements
-- MySQL database support for user authentication, course listings, etc.
+- MySQL database support for user authentication, course listings, etc
 - Development prototypes presented in `/mockup/` as design reference
 - Static assets under `/img/`, and source for website pages in `/sito/`
 
----
 
 ## 📂 Project Structure
 
@@ -28,9 +26,6 @@ U‑niversity/
 ├── .vscode/ ← repo or editor configuration files
 ├── RELAZIONE.pdf ← technical report submitted for the course
 └── README.md ← this file
-ℹ️ Directory contents derived from GitHub repo metadata :contentReference[oaicite:3]{index=3}.
-
----
 
 ## 🛠 Prerequisites
 
@@ -39,7 +34,6 @@ U‑niversity/
 - **Node.js + npm** if you need to rebuild SCSS/JS assets
 - Web server such as **Apache** or **Nginx** configured for PHP / Hack
 
----
 
 ## ⚡ Setup & Run Guide
 
@@ -71,7 +65,7 @@ npm install
 And to build assets:
 npm run build
 
-onfigure your web server
+Configure your web server
 
     Point the document root to the sito/ folder (e.g., "/path/to/U‑niversity/sito")
 
@@ -99,7 +93,7 @@ Depending on the initial database import, the app might include pre‑loaded use
 
 📄 Project Report
 
-The file RELAZIONE.pdf contains the technical documentation, design choices, and development reflections created for the course submission.
+The file RELAZIONE.pdf contains the technical documentation, design choices and development reflections created for the course submission.
 💡 Future Enhancements
 
     Improve password security with hashing algorithms
